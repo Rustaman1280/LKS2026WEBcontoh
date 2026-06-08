@@ -1,0 +1,295 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 3190 >>
+stream
+BT
+/F1 20 Tf
+50 740 Td
+(PintarMenabung - Database Schema Diagram) Tj
+ET
+BT
+/F1 10 Tf
+50 720 Td
+(Generated for LKS Web Technologies 2026 - Server Side Phase 1) Tj
+ET
+0.1 0.3 0.6 rg
+50 630 160 20 re f
+BT
+/F2 11 Tf
+1.0 1.0 1.0 rg
+58 636 Td
+(users) Tj
+ET
+0.95 0.95 0.95 rg
+50 535 160 95 re f
+0.2 0.2 0.2 RG
+1 w
+50 535 160 115 re S
+0 0 0 rg
+BT
+/F1 9 Tf
+58 615 Td
+(id : BIGINT (PK)) Tj
+ET
+BT
+/F1 9 Tf
+58 600 Td
+(name : VARCHAR(255)) Tj
+ET
+BT
+/F1 9 Tf
+58 585 Td
+(email : VARCHAR(255) (UQ)) Tj
+ET
+BT
+/F1 9 Tf
+58 570 Td
+(password : VARCHAR(255)) Tj
+ET
+BT
+/F1 9 Tf
+58 555 Td
+(created_at : TIMESTAMP) Tj
+ET
+BT
+/F1 9 Tf
+58 540 Td
+(updated_at : TIMESTAMP) Tj
+ET
+0.1 0.3 0.6 rg
+50 460 160 20 re f
+BT
+/F2 11 Tf
+1.0 1.0 1.0 rg
+58 466 Td
+(currencies) Tj
+ET
+0.95 0.95 0.95 rg
+50 365 160 95 re f
+0.2 0.2 0.2 RG
+1 w
+50 365 160 115 re S
+0 0 0 rg
+BT
+/F1 9 Tf
+58 445 Td
+(id : BIGINT (PK)) Tj
+ET
+BT
+/F1 9 Tf
+58 430 Td
+(name : VARCHAR(255)) Tj
+ET
+BT
+/F1 9 Tf
+58 415 Td
+(symbol : VARCHAR(255)) Tj
+ET
+BT
+/F1 9 Tf
+58 400 Td
+(code : VARCHAR(255) (UQ)) Tj
+ET
+BT
+/F1 9 Tf
+58 385 Td
+(created_at : TIMESTAMP) Tj
+ET
+BT
+/F1 9 Tf
+58 370 Td
+(updated_at : TIMESTAMP) Tj
+ET
+0.1 0.3 0.6 rg
+350 540 220 20 re f
+BT
+/F2 11 Tf
+1.0 1.0 1.0 rg
+358 546 Td
+(wallets) Tj
+ET
+0.95 0.95 0.95 rg
+350 430 220 110 re f
+0.2 0.2 0.2 RG
+1 w
+350 430 220 130 re S
+0 0 0 rg
+BT
+/F1 9 Tf
+358 525 Td
+(id : BIGINT (PK)) Tj
+ET
+BT
+/F1 9 Tf
+358 510 Td
+(user_id : BIGINT (FK -> users.id)) Tj
+ET
+BT
+/F1 9 Tf
+358 495 Td
+(name : VARCHAR(255)) Tj
+ET
+BT
+/F1 9 Tf
+358 480 Td
+(currency_code : VARCHAR(FK -> currencies.code)) Tj
+ET
+BT
+/F1 9 Tf
+358 465 Td
+(deleted_at : TIMESTAMP (NULL)) Tj
+ET
+BT
+/F1 9 Tf
+358 450 Td
+(created_at : TIMESTAMP) Tj
+ET
+BT
+/F1 9 Tf
+358 435 Td
+(updated_at : TIMESTAMP) Tj
+ET
+0.1 0.3 0.6 rg
+50 290 200 20 re f
+BT
+/F2 11 Tf
+1.0 1.0 1.0 rg
+58 296 Td
+(categories) Tj
+ET
+0.95 0.95 0.95 rg
+50 180 200 110 re f
+0.2 0.2 0.2 RG
+1 w
+50 180 200 130 re S
+0 0 0 rg
+BT
+/F1 9 Tf
+58 275 Td
+(id : BIGINT (PK)) Tj
+ET
+BT
+/F1 9 Tf
+58 260 Td
+(name : VARCHAR(255)) Tj
+ET
+BT
+/F1 9 Tf
+58 245 Td
+(icon : VARCHAR(255)) Tj
+ET
+BT
+/F1 9 Tf
+58 230 Td
+(color : VARCHAR(255)) Tj
+ET
+BT
+/F1 9 Tf
+58 215 Td
+(type : ENUM('INCOME','EXPENSE')) Tj
+ET
+BT
+/F1 9 Tf
+58 200 Td
+(created_at : TIMESTAMP) Tj
+ET
+BT
+/F1 9 Tf
+58 185 Td
+(updated_at : TIMESTAMP) Tj
+ET
+0.1 0.3 0.6 rg
+350 290 220 20 re f
+BT
+/F2 11 Tf
+1.0 1.0 1.0 rg
+358 296 Td
+(transactions) Tj
+ET
+0.95 0.95 0.95 rg
+350 165 220 125 re f
+0.2 0.2 0.2 RG
+1 w
+350 165 220 145 re S
+0 0 0 rg
+BT
+/F1 9 Tf
+358 275 Td
+(id : BIGINT (PK)) Tj
+ET
+BT
+/F1 9 Tf
+358 260 Td
+(wallet_id : BIGINT (FK -> wallets.id)) Tj
+ET
+BT
+/F1 9 Tf
+358 245 Td
+(category_id : BIGINT (FK -> categories.id)) Tj
+ET
+BT
+/F1 9 Tf
+358 230 Td
+(amount : INT) Tj
+ET
+BT
+/F1 9 Tf
+358 215 Td
+(date : DATE) Tj
+ET
+BT
+/F1 9 Tf
+358 200 Td
+(note : VARCHAR(255) (NULL)) Tj
+ET
+BT
+/F1 9 Tf
+358 185 Td
+(created_at : TIMESTAMP) Tj
+ET
+BT
+/F1 9 Tf
+358 170 Td
+(updated_at : TIMESTAMP) Tj
+ET
+0.2 0.6 0.2 RG
+1.5 w
+210 615 m 280 615 l 280 525 l 350 525 l S
+345 528 m 350 525 l 345 522 l S
+210 400 m 300 400 l 300 495 l 350 495 l S
+345 498 m 350 495 l 345 492 l S
+460 430 m 460 310 l S
+457 315 m 460 310 l 463 315 l S
+250 290 m 300 290 l 300 260 l 350 260 l S
+345 263 m 350 260 l 345 257 l S
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003493 00000 n 
+0000003563 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3638
+%%EOF
